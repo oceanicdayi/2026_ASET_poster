@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生成式 AI 輔助地球科學數位敘事之縱向發展｜ASET 2026 海報</title>
+<style>
+:root { --navy:#0e3d7e; --ink:#191919; --muted:#5a5a5a; --tint:#eef4fb; --line:#d5d5d5; }
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body { margin: 0; font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif; color: var(--ink);
+  line-height: 1.65; background: #fff; }
+header { background: var(--navy); color: #fff; padding: 2.2rem 1.25rem 1.8rem; text-align: center; }
+header .conf { font-size: .85rem; opacity: .9; }
+header h1 { font-size: clamp(1.6rem, 4.2vw, 2.9rem); line-height: 1.25; margin: .7rem 0 .4rem; text-wrap: balance; }
+header .sub { font-size: clamp(1.05rem, 2.3vw, 1.5rem); font-weight: 600; color: #cce3fd; text-wrap: balance; }
+header .auth { font-size: .95rem; margin-top: .9rem; }
+main { max-width: 1320px; margin: 0 auto; padding: 1.5rem 1.25rem 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 2.5rem; }
+@media (min-width: 1100px) { main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.col { min-width: 0; }
+section { margin-bottom: 2rem; }
+h2 { font-size: 1.55rem; margin: 0 0 .9rem; color: var(--navy); border-bottom: 3px solid var(--navy); padding-bottom: .3rem;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; }
+h2 small { font-size: .9rem; font-weight: 500; color: var(--muted); }
+h3 { font-size: 1.1rem; margin: .8rem 0 .4rem; }
+p { margin: 0 0 .7rem; } ul { margin: 0 0 .6rem; padding-left: 1.3rem; } li { margin-bottom: .35rem; }
+.q { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .6rem; }
+.q div { background: var(--tint); border-left: 5px solid #257de0; padding: .6rem .8rem; font-size: .92rem; line-height: 1.5; }
+.q b { display: block; color: var(--navy); font-size: 1.02rem; }
+.sem { border: 1px solid #c9d6e6; border-radius: .6rem; padding: .7rem .8rem .6rem; margin-bottom: .7rem; }
+.sem h3 { margin: 0 0 .5rem; } .sem h3 span { font-weight: 500; color: var(--muted); font-size: .85rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .35rem .4rem; }
+.chip { display: flex; align-items: center; gap: .35rem; border: 1px solid var(--line); border-left: 5px solid var(--c);
+  border-radius: .3rem; padding: .12rem .5rem .12rem .4rem; font-size: .85rem; background: #fff; }
+.chip b { color: var(--muted); min-width: 1.1rem; text-align: right; }
+.ai { background: var(--ink); color: #fff; border-radius: .25rem; padding: 0 .35rem; font-size: .72rem; font-weight: 700; white-space: nowrap; }
+.noai { margin-top: .5rem; font-size: .85rem; background: #f1f1f1; border-radius: .3rem; padding: .3rem .6rem; }
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .82rem; color: #444; margin: .2rem 0 .7rem; }
+.lg { display: inline-flex; align-items: center; gap: .35rem; } .lg i { width: 1rem; height: .65rem; border-radius: .15rem; display: inline-block; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .88rem; line-height: 1.5; }
+th { background: var(--navy); color: #fff; padding: .4rem .6rem; text-align: left; }
+td { padding: .4rem .6rem; border-bottom: 1px solid #d9d9d9; vertical-align: top; }
+td:first-child { font-weight: 700; white-space: nowrap; color: var(--navy); }
+figure { margin: 0 0 .9rem; } figure img { width: 100%; height: auto; display: block; }
+figcaption { font-size: .82rem; color: var(--muted); line-height: 1.5; margin-top: .35rem; } figcaption b { color: var(--ink); }
+.gal { display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) { .gal { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.gal figure { margin: 0; border: 1px solid var(--line); border-radius: .4rem; overflow: hidden; background: #fafafa; }
+.gal img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; } .gal img.top { object-position: top; aspect-ratio: 16 / 10; }
+.gal figcaption { padding: .35rem .5rem .45rem; margin: 0; }
+.rowlab { font-weight: 800; margin: .8rem 0 .4rem; } .t1 { color: #257de0; } .t2 { color: #c2500f; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .7rem 0; }
+@media (min-width: 640px) { .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tile { background: #f4f7fb; border-radius: .5rem; padding: .6rem .7rem; }
+.tile .v { font-size: 2.3rem; font-weight: 800; color: var(--navy); line-height: 1.1; }
+.tile .l { font-size: .92rem; font-weight: 700; } .tile .n { font-size: .78rem; color: var(--muted); line-height: 1.4; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; align-items: start; }
+@media (min-width: 640px) { .two { grid-template-columns: 1fr 1fr; } .two.w64 { grid-template-columns: 1.55fr 1fr; } .two.w46 { grid-template-columns: 1fr 2.3fr; } }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .4rem; margin: .2rem 0 .7rem; }
+.flow div { background: var(--navy); color: #fff; border-radius: .4rem; padding: .45rem .6rem; font-size: .82rem; line-height: 1.45; }
+.flow div b { display: block; font-size: .92rem; color: #cce3fd; }
+.flow div.h { background: #fff; color: var(--ink); border: 2px dashed var(--navy); } .flow div.h b { color: var(--navy); }
+.case { border: 1px solid #c9d6e6; border-radius: .5rem; padding: .6rem .8rem; margin-bottom: .6rem; font-size: .9rem; }
+.case .ch { display: flex; flex-wrap: wrap; gap: .1rem .7rem; align-items: baseline; } .case .ch b { font-size: 1.05rem; color: var(--navy); }
+.case .ch span { color: var(--muted); }
+.steps { display: grid; gap: .3rem; margin: .3rem 0; } .steps em { font-style: normal; font-weight: 800; margin-right: .4rem; }
+.steps div:first-child em { color: #257de0; } .steps div:last-child em { color: #c2500f; }
+.judge { margin: 0; background: #f4f4f4; padding: .3rem .5rem; border-radius: .3rem; }
+.key { background: var(--navy); color: #fff; border-radius: .6rem; padding: .9rem 1.1rem; margin-bottom: .9rem; }
+.key b { color: #ffd98a; } .key ul { margin: 0; }
+.small { font-size: .85rem; color: #444; }
+footer { max-width: 1320px; margin: 0 auto 2rem; padding: 1rem 1.25rem 0; font-size: .8rem; color: var(--muted); line-height: 1.6;
+  border-top: 1px solid #c9c9c9; overflow-wrap: anywhere; }
+</style></head><body>
+<header>
+  <div class="conf">2026 第 42 屆科學教育國際研討會（ASET 2026）｜2026 42nd International Conference of Science Education in Taiwan</div>
+  <h1>生成式 AI 輔助地球科學數位敘事之縱向發展</h1>
+  <div class="sub">學生網頁作品與大型語言模型輔助評量的探索性研究</div>
+  <div class="auth">陳達毅｜臺北市立大學地球環境暨生物資源學系 兼任助理教授｜oceanicdayi@gmail.com</div>
+</header>
+
+<main>
+<div class="col">
+
+<section>
+<h2>緒論與文獻回顧 <small>14 位連續修課學生的探索性個案研究</small></h2>
+<p>AI 讓學生很快做出網頁、程式與報告，但作品變漂亮不等於理解變深。Habib 與 Gardiner（2026）回顧 42 篇研究指出，生成式 AI 對創造力自我效能的影響並不一致，關鍵在學習者能否分清哪些決策出於自己、哪些由 AI 生成（歸因清晰度）；成果多由 AI 完成時，只留下「模糊的精熟經驗」，因此建議評量重歷程而非成品。本研究據此追蹤同一批學生兩學期的全部作業，以可追溯的歷程證據回答四個問題：</p>
+<div class="q">
+  <div><b>Q1 課程設計</b>AI 與資訊素養訓練如何放進任務？</div>
+  <div><b>Q2 學習歷程</b>學生留下哪些可追溯的證據？</div>
+  <div><b>Q3 AI 評量</b>AI 能否有憑有據地評量作品？</div>
+  <div><b>Q4 成效與探究</b>表現與探究證據有何變化？</div>
+</div>
+</section>
+
+<section>
+<h2>Q1　上下學期課程設計 <small>27 份作業</small></h2>
+<div class="legend"><span class="lg"><i style="background:#257de0"></i>概念網頁／互動展示</span><span class="lg"><i style="background:#6a4ce2"></i>程式與工具流程</span><span class="lg"><i style="background:#ec4647"></i>推導／手繪</span><span class="lg"><i style="background:#008a17"></i>實驗／參訪</span><span class="lg"><i style="background:#f2a600"></i>演講反思</span><span class="lg"><i style="background:#191919"></i>期末專題</span><span class="lg"><span class="ai">AI</span>題目明列或鼓勵使用生成式 AI</span></div>
+<div class="sem"><h3 class="t1">上學期 T1｜地球物理通論 <span>2025-09～2026-01｜16 項作業｜20 人修課</span></h3>
+  <div class="chips"><div class="chip" style="--c:#257de0"><b>1</b><span>概論互動程式</span><span class="ai">AI 範本提示詞</span></div>
+<div class="chip" style="--c:#257de0"><b>2</b><span>課程介紹網頁</span><span class="ai">AI 範本提示詞</span></div>
+<div class="chip" style="--c:#6a4ce2"><b>3</b><span>Codespaces＋PR</span><span class="ai">AI 協助程式</span></div>
+<div class="chip" style="--c:#ec4647"><b>4</b><span>折射走時推導</span></div>
+<div class="chip" style="--c:#008a17"><b>5</b><span>折射震測實驗（分組）</span></div>
+<div class="chip" style="--c:#f2a600"><b>6</b><span>演講心得</span></div>
+<div class="chip" style="--c:#6a4ce2"><b>7</b><span>重力程式＋Git</span></div>
+<div class="chip" style="--c:#257de0"><b>8</b><span>free-air 互動展示</span></div>
+<div class="chip" style="--c:#6a4ce2"><b>9</b><span>自製 AI 小助手</span><span class="ai">AI</span></div>
+<div class="chip" style="--c:#6a4ce2"><b>10</b><span>PyGMT 板塊邊界圖</span></div>
+<div class="chip" style="--c:#257de0"><b>11</b><span>PyGMT 教學網站</span></div>
+<div class="chip" style="--c:#191919"><b>12</b><span>期末初稿</span></div>
+<div class="chip" style="--c:#f2a600"><b>13</b><span>演講心得（5 題引導）</span></div>
+<div class="chip" style="--c:#f2a600"><b>14</b><span>演講心得</span></div>
+<div class="chip" style="--c:#191919"><b>15</b><span>期末報告 30%</span></div>
+<div class="chip" style="--c:#191919"><b>16</b><span>AI 對話歷程分享</span><span class="ai">AI 歷程</span></div></div>
+  <div class="noai"><b>不可使用 AI 的評量：</b>期中考 30%、隨堂測驗 4 項、即時回饋 2 項</div></div>
+<div class="sem"><h3 class="t2">下學期 T2｜地震學 <span>2026-02～2026-06｜11 項作業｜21 人修課</span></h3>
+  <div class="chips"><div class="chip" style="--c:#6a4ce2"><b>1</b><span>環境與帳號</span></div>
+<div class="chip" style="--c:#257de0"><b>2</b><span>第 1 章網頁</span></div>
+<div class="chip" style="--c:#f2a600"><b>3</b><span>演講＋個人化 GEM 地震報告</span><span class="ai">AI 自建 GEM</span></div>
+<div class="chip" style="--c:#008a17"><b>4</b><span>地震學實驗分析</span><span class="ai">鼓勵 Antigravity</span></div>
+<div class="chip" style="--c:#008a17"><b>5</b><span>地震工程中心參訪</span><span class="ai">鼓勵 Antigravity</span></div>
+<div class="chip" style="--c:#f2a600"><b>6</b><span>演講心得＋向講者提問</span></div>
+<div class="chip" style="--c:#257de0"><b>7</b><span>第 3 章報告（口頭）</span></div>
+<div class="chip" style="--c:#ec4647"><b>8</b><span>USGS 案例＋手繪震源機制</span></div>
+<div class="chip" style="--c:#257de0"><b>9</b><span>第 4 章＋震源球互動</span></div>
+<div class="chip" style="--c:#ec4647"><b>10</b><span>P-file 初動手繪</span><span class="ai">Gemini 選做</span></div>
+<div class="chip" style="--c:#191919"><b>11</b><span>Raspberry Pi 地震儀專案（分組）＋學期回顧</span><span class="ai">AI</span></div></div>
+  <div class="noai"><b>不可使用 AI 的評量：</b>期中考 40%；另有口頭報告 3 次（報告＋教師追問）</div></div>
+<div class="tablewrap"><table>
+<tr><th style="width:17%">比較面向</th><th style="width:41%">上學期 T1</th><th>下學期 T2</th></tr>
+<tr><td>AI 的位置</td><td>範本提示詞生成網頁與程式；期末分享 AI 對話歷程</td><td>嵌入學科任務：自建 GEM、Antigravity 資料分析、Gemini 繪圖（選做）</td></tr>
+<tr><td>資訊素養訓練</td><td>Git／PR、Codespaces、PyGMT、Hugging Face 部署逐項拆開練習</td><td>工具融入成果：GitHub Pages、互動網頁、Overleaf 報告與簡報</td></tr>
+<tr><td>鷹架類型</td><td>操作步驟與範本（怎麼做）</td><td>主題清單、指定圖說與工程問題（要解釋什麼）</td></tr>
+<tr><td>獨立理解入口</td><td>手寫推導、不可用 AI 的測驗</td><td>手繪震源機制、向講者提問、口頭報告與追問</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Q2　學習歷程的呈現 <small>14 位學生 × 27 項作業</small></h2>
+<div class="two w64">
+<figure class=""><img src="img/fig01.png" loading="lazy" alt=""><figcaption><b>圖 1　14 位學生的繳交歷程。</b>每列一位學生、每格一項作業；繳交與遲交只描述行為投入，不代表能力。</figcaption></figure>
+<div><div class="cases"></div>
+<p class="small"></p></div>
+</div>
+</section>
+
+</div>
+<div class="col">
+
+<section>
+<h2>Q3　AI 能否用於學生評量？ <small>AI 作為評量工具</small></h2>
+<div class="flow">
+  <div><b>① 素材</b>繳交內文、PDF 逐頁圖文、公開網頁</div>
+  <div><b>② 規準</b>八構面四級探索性規準＋證據編碼</div>
+  <div><b>③ 兩位 AI 評量者</b>不同模型、互不知情，各自逐生評量</div>
+  <div><b>④ 程式稽核</b>每句引文回查原檔，是否逐字存在</div>
+  <div class="h"><b>⑤ 教師複核</b>面談與獨立任務驗證（下一步）</div>
+</div>
+<div class="tiles">
+  <div class="tile"><div class="v">83%</div><div class="l">等級完全一致</div><div class="n">兩位 AI 都給等級的 202 格</div></div>
+  <div class="tile"><div class="v">100%</div><div class="l">相差不超過一級</div><div class="n">平均差 +0.12 級（B−A）</div></div>
+  <div class="tile"><div class="v">0.48</div><div class="l">加權 κ（線性）</div><div class="n">AI 與 AI 的一致性，非人機一致性</div></div>
+  <div class="tile"><div class="v">100%</div><div class="l">引文逐字可回查</div><div class="n">1072/1072 筆文字引文</div></div>
+</div>
+<div class="two w46">
+  <figure class=""><img src="img/fig02.png" loading="lazy" alt=""><figcaption><b>圖 2　兩位 AI 的等級對照</b>（202 格）。分歧都只差一級。</figcaption></figure>
+  <figure class=""><img src="img/fig03.png" loading="lazy" alt=""><figcaption><b>圖 3　教師評分的分布。</b>可用 AI 的作業分數 98% 在 85–98 分；不可用 AI 的考試與測驗（灰底）較分散。已排除全班同分的項目。</figcaption></figure>
+</div>
+<div class="key"><ul><li><b>可以做初評與查錯</b>：1,072 筆文字引文全部能在學生原檔逐字找到；每位學生另查出 3–13 處學科錯誤（如 P／T 軸畫反）。</li><li><b>不能單獨定等級</b>：等級集中在第 2 級，κ 只有 0.48；跨學期判斷一致率 79%。</li><li><b>尚未與教師比對</b>：這是 AI 對 AI 的穩定性，不是效度；引文存在不代表推論正確。</li></ul></div>
+</section>
+
+<section>
+<h2>Q4　學習成效與探究式思考 <small>不歸因於 AI 或本課程</small></h2>
+<figure class=""><img src="img/fig04.png" loading="lazy" alt=""><figcaption><b>圖 4　八構面等級（兩位 AI 取較低者）。</b>粗體＝兩位相同；交叉線＝無可用證據（NA）。等級不是成績，也不加總。</figcaption></figure>
+<div class="two">
+  <figure class=""><img src="img/fig05.png" loading="lazy" alt=""><figcaption><b>圖 5　跨學期判斷</b>（14 人 × 8 構面）。兩位 AI 都同意才計入。</figcaption></figure>
+  <figure class=""><img src="img/fig06.png" loading="lazy" alt=""><figcaption><b>圖 6　探究與 AI 素養的證據</b>（N = 14）。</figcaption></figure>
+</div>
+<div class="two w64">
+  <div class="key"><ul><li><b>作品變豐富</b>：PDF 頁數 14／14 位增加（圖 7）。</li><li><b>能確認的能力上升很少</b>：112 項跨學期判斷中，上升 1、持平 19、下降 0、證據不足 92（圖 5）。</li><li><b>探究證據變多</b>：提出問題或假設的學生由 4 位變 9 位（圖 6）；T2 作業直接要求提問，所以也反映任務設計。</li><li><b>AI 查核是共同缺口</b>：兩位 AI 都找到「拿 AI 答案比對教材或手算」證據的學生為 0／14；只有一位 AI 找到的有 1 位。</li></ul></div>
+  <figure class=""><img src="img/fig07.png" loading="lazy" alt=""><figcaption><b>圖 7　作品特徵</b>（個人作業，每線一位學生）。這是作品的量，不是能力；只計 PDF 附件，會低估多交連結的上學期。</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>教學意涵與限制</h2>
+<div class="two">
+<div><h3>下一輪課程可以怎麼改</h3><ul><li>AI 繪圖與解說的作業，加一段「找出一處與手繪或原始資料不一致的地方」。</li><li>保留手寫推導、手繪與口頭追問；提示詞與 AI 對話一併繳交。</li><li>分組專案加上個人負責部分與短問答，成果才能歸因到個人。</li></ul></div>
+<div><h3>解讀這些結果時的限制</h3><ul><li>樣本小（14 人）、無對照組、單一教師；個案之間不獨立。</li><li>兩學期的學科、任務、工具與鷹架都不同，變化不能歸因於 AI 或本課程。</li><li>AI 評量未經教師複核；外部連結與口頭逐字稿大多未納入。</li></ul></div>
+</div>
+</section>
+
+</div>
+</main>
+<footer><b>資料與方法</b>　資料截止 2026-12-03。修課 27 位、有紀錄 26 位、連續修課 14 位（分析對象）。AI 評量者 A：Claude Fable 5.2；B：Claude Opus 5.5；同一協定、各自獨立。規準為八構面四級探索性規準，未經信效度驗證。<br><b>聲明</b>　文案、圖表與評量流程由生成式 AI 協助製作。學生以匿名代號呈現；本頁不含學生作品影像。<br><b>參考文獻</b>　Habib, S., &amp; Gardiner, Z. K. (2026). Generative AI and creative self-efficacy: A systematic review. <i>Thinking Skills and Creativity, 62</i>, 102234. https://doi.org/10.1016/j.tsc.2026.102234</footer>
+
+</body></html>
