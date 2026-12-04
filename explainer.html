@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海報 v6b 說明稿與問答準備｜ASET 2026</title><style>
+:root { --navy:#0e3d7e; --ink:#1c1c1c; --muted:#5a5a5a; --tint:#eef4fb; --line:#d8dee6; }
+* { box-sizing: border-box; }
+html { font-size: 17px; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body { margin: 0; font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif; color: var(--ink);
+  line-height: 1.8; background: #fff; }
+header { background: var(--navy); color: #fff; padding: 2rem 1.25rem 1.6rem; }
+header .in { max-width: 1180px; margin: 0 auto; }
+header .k { font-size: .85rem; color: #cce3fd; }
+header h1 { font-size: clamp(1.5rem, 3.6vw, 2.3rem); line-height: 1.3; margin: .4rem 0 .5rem; text-wrap: balance; }
+header a { color: #fff; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+@media (min-width: 1000px) {
+  .wrap { grid-template-columns: 15rem minmax(0, 1fr); }
+  nav { position: sticky; top: 1rem; align-self: start; max-height: calc(100vh - 2rem); overflow-y: auto; }
+}
+nav { font-size: .88rem; line-height: 1.5; border: 1px solid var(--line); border-radius: .6rem; padding: .9rem 1rem; background: #fafcfe; }
+nav b { display: block; color: var(--navy); margin: .7rem 0 .3rem; } nav b:first-child { margin-top: 0; }
+nav a { display: block; color: var(--ink); text-decoration: none; padding: .18rem 0; }
+nav a:hover { color: var(--navy); text-decoration: underline; }
+article { min-width: 0; max-width: 46rem; }
+article h2 { font-size: 1.6rem; color: var(--navy); border-bottom: 3px solid var(--navy); padding-bottom: .3rem; margin: 2.6rem 0 1rem; }
+article h2:first-of-type { margin-top: .5rem; }
+article h3 { font-size: 1.25rem; color: var(--navy); margin: 2.2rem 0 .6rem; padding-left: .7rem; border-left: 5px solid #257de0; line-height: 1.4; }
+article p { margin: 0 0 .9rem; } article ul, article ol { margin: 0 0 1rem; padding-left: 1.4rem; } article li { margin-bottom: .35rem; }
+article blockquote { margin: 0 0 1.2rem; padding: .7rem 1rem; background: var(--tint); border-left: 5px solid var(--navy);
+  border-radius: 0 .4rem .4rem 0; font-size: .92rem; }
+article blockquote p { margin: 0 0 .3rem; }
+article code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .85em; background: #f1f3f5; padding: .05rem .3rem;
+  border-radius: .2rem; overflow-wrap: anywhere; }
+article hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+.tablewrap { overflow-x: auto; margin: 0 0 1.2rem; border: 1px solid var(--line); border-radius: .5rem; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.6; }
+th { background: var(--navy); color: #fff; text-align: left; padding: .5rem .7rem; white-space: nowrap; }
+td { padding: .5rem .7rem; border-top: 1px solid var(--line); vertical-align: top; min-width: 6rem; }
+tr:nth-child(even) td { background: #f8fafc; } td:first-child { font-weight: 700; color: var(--navy); }
+figure { margin: 1rem 0 1.2rem; padding: .8rem; border: 1px solid var(--line); border-radius: .6rem; background: #fff; }
+figure img { display: block; width: 100%; height: auto; } figure.narrow img { max-width: 30rem; margin: 0 auto; }
+figcaption { font-size: .85rem; color: var(--muted); margin-top: .5rem; text-align: center; }
+.qr { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: .8rem; } .qr img { width: 9rem; height: 9rem; }
+footer { max-width: 1180px; margin: 0 auto; padding: 1rem 1.25rem 2rem; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); }
+@media print {
+  @page { size: A4; margin: 16mm 15mm; }
+  html { font-size: 10.5pt; } nav, .noprint { display: none; } .wrap { display: block; padding: 0; } article { max-width: none; }
+  header { padding: 8mm 6mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  th, tr:nth-child(even) td, article blockquote { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tablewrap { overflow: visible; } table { font-size: 9pt; } tr, figure, blockquote { break-inside: avoid; } h2, h3 { break-after: avoid; }
+  figure img { max-height: 105mm; width: auto; max-width: 100%; margin: 0 auto; }
+}
+</style></head><body>
+<header><div class="in"><div class="k">2026 第 42 屆科學教育國際研討會（ASET 2026）海報</div>
+<h1>海報 v6b 說明稿與問答準備</h1>
+<div>生成式 AI 輔助地球科學數位敘事之縱向發展：學生網頁作品與大型語言模型輔助評量的探索性研究</div>
+<div class="noprint" style="margin-top:.6rem"><a href="./">← 回到海報網頁</a>　｜　<a href="explainer_v6b.pdf">下載 PDF</a></div></div></header>
+<div class="wrap"><nav aria-label="目錄"><b>第一部分　海報說明稿（依閱讀順序）</b><a href="#s2">開場（約 30 秒）</a><a href="#s3">緒論與文獻回顧</a><a href="#s4">Q1　上下學期課程設計（色塊圖與對照表）</a><a href="#s5">學生作品（12 張圖）</a><a href="#s6">Q2　學習歷程的呈現</a><a href="#s7">Q3　AI 能否用於學生評量？</a><a href="#s8">Q4　學習成效與探究式思考</a><a href="#s9">教學意涵與限制</a><a href="#s10">收尾一句話</a><b>第二部分　九個問題</b><a href="#s12">1. 八個構面分別解說</a><a href="#s13">2. AI 如何進行八個構面評分？有哪些對應證據？</a><a href="#s14">3. 圖 5 如何判定上下學期的表現是「持平」？</a><a href="#s15">4. 學生 K 的「後設認知」：證據在哪</a><a href="#s16">5. 圖 6 的探究與 AI 素養證據項目</a><a href="#s17">6. 圖 4 中 AI 評定等級的依據是什麼？證據在哪？</a><a href="#s18">7. 如何進行編碼並舉例</a><a href="#s19">8. GitHub 網頁連結的 QR code</a><a href="#s20">9. 新學期如何進行課程？從學生端收集哪些資料？</a></nav><article><blockquote>
+<p>對象：海報 v6b｜整理日期：2026-12-04
+學生以海報上的代號 A–N 稱呼。所有數字與引文都取自 <code>analysis/ai_assessment/runs/{A,B}/</code> 與 <code>summary/</code>，可回查。
+兩位 AI 評量者：A＝Claude Fable 5.2、B＝Claude Opus 5.5。以下的等級與判斷都是 <strong>AI 初評，尚未經教師複核</strong>。</p>
+</blockquote>
+<hr />
+<h2 id="s1">第一部分　海報說明稿（依閱讀順序）</h2>
+<h3 id="s2">開場（約 30 秒）</h3>
+<p>這張海報報告的是同一位教師、連續兩個學期的課：上學期「地球物理通論」、下學期「地震學」。兩門課都讓學生用生成式 AI 協作做網頁、程式與報告。我想回答的不是「AI 讓作品變好了嗎」，而是「作品變好之後，還看得出學生自己懂了多少嗎」。分析對象是兩學期都修課的 14 位學生。</p>
+<h3 id="s3">緒論與文獻回顧</h3>
+<ul>
+<li>出發點：AI 讓學生很快做出成品，但成品漂亮不等於理解變深。</li>
+<li>文獻：Habib 與 Gardiner（2026）的系統性回顧指出，生成式 AI 對創造力自我效能的影響並不一致；關鍵是學習者能不能分清哪些決策是自己的、哪些是 AI 生成的。成果多由 AI 完成時，成功經驗不容易算成自己的。所以他們建議評量看歷程，不只看成品。</li>
+<li>據此提出四個問題：Q1 課程設計、Q2 學習歷程、Q3 AI 評量、Q4 成效與探究。</li>
+<li>提醒：文獻這一段是依論文摘要寫的，我還沒有對照原文。被問到細節時請保留。</li>
+</ul>
+<h3 id="s4">Q1　上下學期課程設計（色塊圖與對照表）</h3>
+<p><strong>色塊圖怎麼讀</strong>：每個色塊是一項作業，顏色是任務類型（概念網頁、程式與工具、推導手繪、實驗參訪、演講反思、期末專題），黑底的「AI」標籤表示題目明列或鼓勵使用生成式 AI。</p>
+<ul>
+<li>上學期 16 項作業、20 人修課。AI 主要出現在開頭（教師給範本提示詞，讓學生生成網頁與程式）和期末（分享 AI 對話歷程）。中間是把工具一項一項拆開練：Git、Codespaces、PyGMT、Hugging Face。</li>
+<li>下學期 11 項作業、21 人修課。AI 嵌進學科任務：自建 GEM 學一個地震、鼓勵用 Antigravity 做資料分析、Gemini 繪圖是選做。</li>
+<li>每學期下方的灰色列是<strong>不可使用 AI 的評量</strong>：上學期期中考、4 項隨堂測驗、2 項即時回饋；下學期期中考，另有 3 次口頭報告。</li>
+</ul>
+<p><strong>對照表四列的重點</strong>：</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>面向</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 的位置</td>
+<td>從「用範本提示詞生成」變成「嵌在學科任務裡」</td>
+</tr>
+<tr>
+<td>資訊素養訓練</td>
+<td>從「工具分項練習」變成「工具融入成果」</td>
+</tr>
+<tr>
+<td>鷹架類型</td>
+<td>從教「怎麼做」（步驟與範本）變成指定「要解釋什麼」（主題清單、指定問題）</td>
+</tr>
+<tr>
+<td>獨立理解入口</td>
+<td>上學期是手寫推導與測驗；下學期是手繪震源機制、向講者提問、口頭報告</td>
+</tr>
+</tbody>
+</table></div>
+<p>要主動說明的限制：這是讀 27 份作業說明得到的<strong>任務設計</strong>分析，不是學生實際怎麼做。兩學期科目不同，所以是兩種設計的對照，不是前後測。</p>
+<h3 id="s5">學生作品（12 張圖）</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>圖</th>
+<th>內容</th>
+<th>可以怎麼說</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1 作業 4</td>
+<td>折射走時手寫推導</td>
+<td>少數能直接看到學生本人推理步驟的材料</td>
+</tr>
+<tr>
+<td>T1 作業 5（兩張）</td>
+<td>震測受波器、現場檢視震測紀錄</td>
+<td>分組野外實驗；小組成果不能直接算個人能力</td>
+</tr>
+<tr>
+<td>T1 作業 10</td>
+<td>PyGMT 板塊邊界圖</td>
+<td>每人指定一個板塊，用程式畫地形、地震、火山</td>
+</tr>
+<tr>
+<td>T2 作業 4</td>
+<td>三分量波形與時頻圖</td>
+<td>真實的地震儀資料</td>
+</tr>
+<tr>
+<td>T2 作業 8</td>
+<td>手繪震源機制球</td>
+<td>依 USGS 的解手繪；畫錯 P、T 軸一眼可見</td>
+</tr>
+<tr>
+<td>T2 作業 10</td>
+<td>由 P 波初動手繪節面</td>
+<td>從測站資料換算方位角與出射角再投影</td>
+</tr>
+<tr>
+<td>T2 作業 11</td>
+<td>自製地震儀</td>
+<td>Raspberry Pi 加速度計，分組</td>
+</tr>
+<tr>
+<td>網頁截圖 4 張</td>
+<td>T1 教學網站與期末報告、T2 章節報告與期末專案</td>
+<td>兩學期共同的成果形式，也是 AI 協助最多的地方；版面精美不列入評量</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s6">Q2　學習歷程的呈現</h3>
+<figure><img src="img/explainer_fig1.png" alt="圖 1　14 位學生的繳交歷程" loading="lazy"><figcaption>圖 1　14 位學生的繳交歷程</figcaption></figure>
+<p><strong>圖 1　14 位學生的繳交歷程</strong></p>
+<ul>
+<li>讀法：每一列是一位學生（A–N），每一格是一項作業。左半藍色是上學期 16 項，右半橘色是下學期 11 項。實心＝準時繳交、斜線＝遲交、空白＝沒有繳交紀錄。</li>
+<li>看到什麼：大部分學生幾乎全交。14 位的繳交率兩學期都是 93%。有一位（M）下學期空白很多。</li>
+<li>不能說什麼：繳交和遲交只描述行為，不代表能力，也不代表動機。上學期作業 5 是分組繳交。</li>
+</ul>
+<p><strong>個案 K（右側文字框）</strong></p>
+<ul>
+<li>上學期：手寫折射推導正確；提示詞在教師範本上加了自己的需求；演講心得以描述為主。</li>
+<li>下學期：在實驗報告裡由環境震動的頻譜提出「交通號誌週期」的假設，再用 RMS 和跨站比對去檢查；手繪震源機制並依構造背景選斷層面；在心得裡檢討自己向 AI 提問失敗的原因。</li>
+<li>兩位 AI 都判定他的「後設認知」上升，這是全部 112 項判斷裡唯一一項「上升」。詳見第二部分第 4 題。</li>
+</ul>
+<p><strong>對照 M</strong>：下學期 11 項只交 4 項，而且多是成品連結，所以八個構面有五個沒有可用證據，標成 NA。NA 不是低分，是任務沒有留下看得到的過程。我沒有推測他少交的原因。</p>
+<h3 id="s7">Q3　AI 能否用於學生評量？</h3>
+<p><strong>流程圖五格</strong>：①素材（繳交內文、PDF 逐頁圖文、公開網頁）→ ②規準（八構面四級＋證據編碼）→ ③兩位 AI 用不同模型、互不知情，各自把 14 位學生評一遍 → ④程式把每一句引文拿回原檔比對 → ⑤教師複核（虛線框，還沒做）。</p>
+<p><strong>四個數字</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>數字</th>
+<th>意思</th>
+<th>要補的一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>83%</td>
+<td>兩位 AI 都給等級的 202 格裡，168 格完全相同</td>
+<td>聽起來高，但等級幾乎都是第 2 級，碰巧一樣的機會本來就大</td>
+</tr>
+<tr>
+<td>100%</td>
+<td>兩位的等級最多只差一級</td>
+<td>平均 B 比 A 高 0.12 級</td>
+</tr>
+<tr>
+<td>0.48</td>
+<td>線性加權 κ，扣掉碰巧一致後的一致程度</td>
+<td>中等。這是 AI 對 AI，不是人機一致性</td>
+</tr>
+<tr>
+<td>100%</td>
+<td>1,072 筆文字引文全部能在學生原檔逐字找到</td>
+<td>只代表引文沒有捏造，不代表推論正確</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="narrow"><img src="img/explainer_fig2.png" alt="圖 2　兩位 AI 的等級對照" loading="lazy"><figcaption>圖 2　兩位 AI 的等級對照</figcaption></figure>
+<p><strong>圖 2　兩位 AI 的等級對照（混淆矩陣）</strong></p>
+<ul>
+<li>讀法：橫軸是評量者 B 給的等級，縱軸是評量者 A 給的等級，格子裡是有幾格落在這裡。對角線是兩位相同。</li>
+<li>數字：對角線 6（都給 1 級）、149（都給 2 級）、13（都給 3 級），合計 168。不一致的 34 格：A 給 2、B 給 3 有 25 格；A 給 1、B 給 2 有 4 格；A 給 3、B 給 2 有 4 格；A 給 2、B 給 1 有 1 格。</li>
+<li>重點：分歧都只差一級；B 傾向給高一點；沒有人給第 4 級。</li>
+</ul>
+<figure><img src="img/explainer_fig3.png" alt="圖 3　教師評分的分布" loading="lazy"><figcaption>圖 3　教師評分的分布</figcaption></figure>
+<p><strong>圖 3　教師評分的分布</strong></p>
+<ul>
+<li>讀法：每一點是一位學生在一項評量拿到的分數。白底是可以用 AI 的作業，灰底是不可以用 AI 的考試與測驗。</li>
+<li>看到什麼：可用 AI 的作業分數 98% 落在 85–98 分，各項的標準差中位數上學期 3.2、下學期 1.3。不可用 AI 的評量分散得多，標準差中位數上學期 13.7、下學期 6.9。</li>
+<li>意思：作業分數分不出學生之間的差異，考試才拉得開。這就是為什麼要另外找「獨立理解」的證據。</li>
+<li>限制：已排除全班同分的項目；下學期不可用 AI 的只有期中考一項；不能據此推論 AI 與分數的因果。</li>
+</ul>
+<p><strong>深藍框三點結論</strong>：AI 可以做初評與查錯（每位學生查出 3–13 處學科錯誤，例如 P、T 軸畫反）；不能單獨定等級；還沒有跟教師比對，所以這是穩定性，不是效度。</p>
+<h3 id="s8">Q4　學習成效與探究式思考</h3>
+<p><strong>圖 4　八構面等級</strong>：見第二部分第 6 題。讀法是每列一位學生、八個構面各有上學期與下學期兩格，顏色越深等級越高，交叉線是 NA。224 格裡第 2 級 178 格、第 3 級 13 格、第 1 級 11 格、NA 22 格。第 3 級有 12 格在下學期。</p>
+<p><strong>圖 5　跨學期判斷</strong>：見第二部分第 3 題。112 項（14 人 × 8 構面）裡上升 1、持平 19、下降 0、證據不足 92。</p>
+<p><strong>圖 6　探究與 AI 素養的證據</strong>：見第二部分第 5 題。橫條長度是「兩位 AI 都找到至少一筆證據」的學生數。</p>
+<figure class="narrow"><img src="img/explainer_fig7.png" alt="圖 7　作品特徵" loading="lazy"><figcaption>圖 7　作品特徵</figcaption></figure>
+<p><strong>圖 7　作品特徵</strong></p>
+<ul>
+<li>讀法：每一條線是一位學生，左端是上學期、右端是下學期。左圖是每項作業 PDF 的平均頁數，右圖是平均圖片數。</li>
+<li>看到什麼：頁數 14 位都增加，圖片數 13 位增加。</li>
+<li>一定要說：這是作品的量，不是能力。而且只算 PDF 附件，上學期很多作業只交連結，所以上學期被低估了。</li>
+</ul>
+<p><strong>深藍框四點</strong>：作品變豐富；能確認的能力上升很少；探究證據變多（但下學期的題目本來就要求提問）；查核 AI 是共同缺口。</p>
+<h3 id="s9">教學意涵與限制</h3>
+<ul>
+<li>三項建議（都還沒實施）：AI 繪圖與解說的作業加一段「找出與手繪或原始資料不一致的地方」；保留手寫、手繪與口頭追問，提示詞與 AI 對話一併繳交；分組專案加上個人負責部分與短問答。</li>
+<li>三項限制：樣本小、無對照組、單一教師、個案不獨立；兩學期的學科、任務、工具與鷹架都不同，變化不能歸因於 AI 或本課程；AI 評量未經教師複核。</li>
+</ul>
+<h3 id="s10">收尾一句話</h3>
+<p>作品變豐富了；學生的理解有沒有變深，現有的證據還不足以回答。這本身就是給下一輪課程設計的訊息。</p>
+<hr />
+<h2 id="s11">第二部分　九個問題</h2>
+<h3 id="s12">1. 八個構面分別解說</h3>
+<p>規準來自 <code>SKILL.md</code> v1.0，四級共通的意思是：1 基礎接觸 → 2 引導下應用 → 3 整合應用 → 4 經驗證的獨立遷移。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>構面</th>
+<th>在看什麼</th>
+<th>第 2 級長什麼樣</th>
+<th>第 3 級長什麼樣</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>科學概念理解與表達</td>
+<td>懂不懂、說不說得清楚</td>
+<td>在提示下解釋公式與現象</td>
+<td>把概念、機制、資料與適用條件連起來</td>
+</tr>
+<tr>
+<td>科學探究能力</td>
+<td>會不會做研究</td>
+<td>照指定流程做實驗與分析</td>
+<td>自己形成問題或假設、分析證據、討論限制</td>
+</tr>
+<tr>
+<td>技術實作與數位應用</td>
+<td>工具用得如何</td>
+<td>照範例修改、部署或計算</td>
+<td>整合多種工具、自己解決錯誤、完成複雜流程</td>
+</tr>
+<tr>
+<td>AI 協作能力</td>
+<td>怎麼跟 AI 合作</td>
+<td>能明確描述需求、反覆調整提示</td>
+<td>拆解問題、與 AI 協作除錯、查核來源</td>
+</tr>
+<tr>
+<td>批判性思考與驗證</td>
+<td>會不會懷疑與檢查</td>
+<td>在引導下檢查或比較</td>
+<td>主動檢視錯誤、資料品質、假設與不確定性</td>
+</tr>
+<tr>
+<td>自主學習能力</td>
+<td>會不會自己往前走</td>
+<td>在給定選項裡選策略</td>
+<td>主動選資料、方法，或做額外學習</td>
+</tr>
+<tr>
+<td>跨領域成果整合</td>
+<td>能不能把東西接起來</td>
+<td>在引導下連結科學與技術</td>
+<td>整合多種知識、資料、軟硬體或傳播方式</td>
+</tr>
+<tr>
+<td>後設認知與學習反思</td>
+<td>知不知道自己怎麼學</td>
+<td>能辨識困難、接受回饋</td>
+<td>說明策略選擇、如何修正與反思</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 1 級是只有接觸或描述（辨認術語、描述觀察、照指令做、寫活動心得）。第 4 級需要「新情境、獨立完成、有驗證」的直接證據，這次沒有任何一格拿到。</p>
+<p>這份規準是探索性的，沒有做過信效度驗證。</p>
+<h3 id="s13">2. AI 如何進行八個構面評分？有哪些對應證據？</h3>
+<p><strong>步驟</strong>（寫在 <code>prompts/assessment/protocol_v1.md</code>）</p>
+<ol>
+<li>一次只讀一位學生。先把該生兩學期所有繳交內文與 PDF 文字讀完，再目視部分頁面圖（手寫推導、實驗、板塊圖、手繪震源機制、期末）。</li>
+<li>可以開的外部連結只有學生公開的 GitHub Pages 與 Blogger；Hugging Face、GitHub 程式庫、AI 對話、Overleaf、YouTube 一律不開，標為未讀。</li>
+<li>每學期、每構面各給一個等級（1–4），並且<strong>每個等級至少附一筆、最多三筆證據</strong>。</li>
+<li>沒有可用證據就填 NA，不能填低分。</li>
+<li>每個等級再標可信度（高／中／低）與一句限制。</li>
+</ol>
+<p><strong>證據的格式</strong>：每筆證據有四個欄位——哪項作業、哪個檔案、原文逐字片段（8–60 字）、這段為何支持判斷。圖片證據則記圖檔路徑與所見內容。</p>
+<p><strong>幾條保守規則</strong></p>
+<ul>
+<li>沒有驗證過獨立性的，最高只能給 3 級。</li>
+<li>不以篇幅、版面、工具數量、AI 產出量代替能力；流暢的報告正文本身不足以支持 3 級。</li>
+<li>教師給的範本提示詞原樣照用，不算 AI 協作證據；只有學生自己增改的部分才算。</li>
+<li>小組成果只能支持「小組完成」，個人能力只從個人心得等可歸因的部分取證。</li>
+</ul>
+<p><strong>證據量</strong>：兩位 AI 合計寫下 1,037 筆構面證據（A 492 筆、B 545 筆）和 272 筆編碼證據，共 1,309 筆；其中 1,072 筆是文字引文，237 筆是圖片或無引文。</p>
+<p><strong>可信度分布</strong>（兩位 AI 共 448 個判斷）：中 311、低 105、高 2、NA 30。也就是說，AI 自己也認為絕大多數判斷只有中等把握。</p>
+<h3 id="s14">3. 圖 5 如何判定上下學期的表現是「持平」？</h3>
+<figure class="narrow"><img src="img/explainer_fig5.png" alt="圖 5　跨學期判斷" loading="lazy"><figcaption>圖 5　跨學期判斷</figcaption></figure>
+<p><strong>判定分三層</strong></p>
+<ol>
+<li><strong>先找可比任務</strong>。只在事先列好的九組配對上比，例如 P4 是上學期作業 4（手寫推導）對下學期作業 8、10（手繪震源機制）；P3 是兩學期的演講心得。</li>
+<li><strong>每位 AI 各自判斷</strong>，只能填上升、持平、下降、證據不足四種。
+   - 上升：兩學期都有中等以上可信度的證據，而且在同一組配對上看得到差異。
+   - 證據不足：只有一邊有證據，或差異主要出現在 AI 協助多、或分組的成果上。
+   - 持平：兩學期在同一組配對上都有證據，但看不出等級差異。</li>
+<li><strong>兩位 AI 都說持平才算持平</strong>。只要兩位不同，就歸到證據不足。</li>
+</ol>
+<p><strong>我核對過的事實</strong>：19 項持平裡，兩位 AI 各自給的上下學期等級全部相同（38 個判斷裡 0 個不同）。所以海報上的「持平」實際上就是「兩學期同級、兩位 AI 都這樣看」。</p>
+<p><strong>持平分布在哪些構面</strong>：科學概念 10、後設認知 4、AI 協作 3、技術實作 1、自主學習 1；探究、批判、跨域三個構面一項都沒有（全是證據不足）。科學概念最多，是因為兩學期都有手寫或手繪這種看得到推理的作業可以比。</p>
+<p><strong>例子（學生 A，科學概念，配對 P4）</strong>：上學期手寫走時推導留下完整步驟，但臨界距離有代數錯誤；下學期手繪測站投影換算大致正確，但沒有畫節面，另一題的手繪球與文字說明不一致。兩位 AI 都給兩學期第 2 級，判定持平。</p>
+<p><strong>持平不等於沒有變化</strong>：規準只有四級，同一級裡可以有深度差異。例如學生 A 的後設認知兩學期都是 2 級，但 AI 註記「下學期開始區分『看懂 AI 的回答』和『自己理解』」，只是還停在打算，沒有執行後的檢核。</p>
+<p><strong>要誠實說的弱點</strong>：協定明文定義了「上升」和「證據不足」，但沒有寫出「持平」的操作定義，是兩位 AI 依「兩側有證據且同級」自行判斷的。另外，兩位 AI 有 21 項是一位說持平、一位說證據不足，這些都被算進證據不足。</p>
+<h3 id="s15">4. 學生 K 的「後設認知」：證據在哪</h3>
+<p>配對是 P3（兩學期的演講心得）。兩位 AI 都給上學期 2 級、下學期 3 級，可信度都是「中」。</p>
+<p><strong>上學期（2 級：辨識困難與偏好）</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>來源</th>
+<th>原句</th>
+<th>AI 的解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>作業 13 演講心得</td>
+<td>「我發現，相較於一般的理論推導，我更傾向於透過『實例』」</td>
+<td>能察覺自己的學習偏好，但沒有說據此怎麼調整</td>
+</tr>
+<tr>
+<td>作業 5 個人心得段落</td>
+<td>「我體會到如何將理論知識運用到實際操作中」</td>
+<td>描述收穫，沒有指出困難或修正</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下學期（3 級：說明策略選擇與修正）</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>來源</th>
+<th>原句</th>
+<th>AI 的解讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>作業 3 演講心得</td>
+<td>「在過往我在詢問AI 問題時總是得不到我心中所想要的答案」</td>
+<td>具體指出過去做法失敗</td>
+</tr>
+<tr>
+<td>作業 3</td>
+<td>「就是給AI 的資訊不夠多，不夠細節，讓他沒辦法精確產出我所想要的」</td>
+<td>診斷失敗的原因</td>
+</tr>
+<tr>
+<td>作業 3</td>
+<td>「會好好去描述我的需求，並給予充分人設、背景及情境等」</td>
+<td>提出修正後的策略</td>
+</tr>
+<tr>
+<td>作業 3</td>
+<td>「我想在未來使用AI 上要多注意自身學習與AI 之間的界線」</td>
+<td>反思 AI 與自己學習的界線</td>
+</tr>
+<tr>
+<td>作業 11 個人學期回顧</td>
+<td>「AI 可以是研究助理，但真正負責判斷的人仍然是自己」</td>
+<td>說明自己對 AI 角色的定位</td>
+</tr>
+<tr>
+<td>作業 11 期末簡報</td>
+<td>「從『直接丟整份PDF』轉為『拆』」</td>
+<td>讀教材的策略由整份丟給 AI 改為拆分、提問、驗證</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>為什麼算上升</strong>：上學期只到「知道自己偏好什麼」，下學期做到「說出哪個策略失敗、為什麼失敗、改成什麼」。同樣是演講心得，可以觀察到深度差異，兩側可信度都是中，符合上升的門檻。</p>
+<p><strong>兩位 AI 自己列的替代解釋</strong></p>
+<ul>
+<li>下學期那場演講的主題就是 AI 使用技巧，題材本身就會引出策略反思。</li>
+<li>心得文字可能經 AI 潤飾。</li>
+<li>用了一學期 AI 的經驗累積。</li>
+<li>修正策略是自述，有沒有真的落實、效果如何，沒有直接證據。</li>
+</ul>
+<p><strong>所以這一項的地位</strong>：是兩個 AI 的共識，不是定論。依專案規則，要經你確認才能正式報告為上升。最直接的驗證方式是找這位學生談，請他拿出一次實際的 AI 對話，指出哪裡用了新策略。</p>
+<h3 id="s16">5. 圖 6 的探究與 AI 素養證據項目</h3>
+<figure class="narrow"><img src="img/explainer_fig6.png" alt="圖 6　探究與 AI 素養的證據" loading="lazy"><figcaption>圖 6　探究與 AI 素養的證據</figcaption></figure>
+<p>數字是「兩位 AI 都在該生該學期找到至少一筆」的學生數（N = 14）。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>代碼</th>
+<th>項目</th>
+<th>指什麼</th>
+<th>上學期 → 下學期</th>
+<th>例子（學生、作業、原句）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SI01</td>
+<td>具體觀察／資料品質</td>
+<td>寫出具體的科學觀察、異常或資料品質問題</td>
+<td>8 → 10</td>
+<td>B，T2 作業 4：「我們一度誤以為某些訊號是我們走動踩出來的震波」</td>
+</tr>
+<tr>
+<td>SI02</td>
+<td>用資料分析解釋</td>
+<td>用資料計算、分析、畫圖或解釋</td>
+<td>7 → 12</td>
+<td>B，T1 作業 5：「透過畫圖與斜率的比較，快速判斷出折射波的速度是否比直達波快」</td>
+</tr>
+<tr>
+<td>SI03</td>
+<td>提出問題／假設</td>
+<td>形成研究問題或可檢驗的假設，含向講者提的實質問題</td>
+<td>4 → 9</td>
+<td>A，T2 作業 3：「為什麼規模達 Mw 7.6，但海嘯沒有特別大？」</td>
+</tr>
+<tr>
+<td>SI04</td>
+<td>對照驗證／不確定性</td>
+<td>做對照、獨立驗證或討論不確定性</td>
+<td>2 → 4</td>
+<td>J，T1 作業 13：「我問的時候其實就有想到反例，像是剛剛提到的403 地震沒有前震」</td>
+</tr>
+<tr>
+<td>AI01</td>
+<td>自訂 AI 任務</td>
+<td>自己訂出明確的 AI 任務、限制或格式</td>
+<td>11 → 4</td>
+<td>A，T1 作業 1：在教師範本後加上「並可以增加一些與生活中的工作的關聯」</td>
+</tr>
+<tr>
+<td>AI02</td>
+<td>比對查核 AI 答案</td>
+<td>拿 AI 的答案比對教材、資料或手算</td>
+<td>0 → 0</td>
+<td>兩位都找到的沒有；只有評量者 A 在學生 J 的 T2 作業 10 找到「程式輸出、GPT 生成與手繪結果比較」</td>
+</tr>
+<tr>
+<td>AI03</td>
+<td>與 AI 除錯再測</td>
+<td>把錯誤訊息給 AI、一起除錯後再測</td>
+<td>1 → 0</td>
+<td>J，T1 作業 7：「在push的過程中出現了問題，所以我問了GPT要怎麼處理」</td>
+</tr>
+<tr>
+<td>AI04</td>
+<td>辨識 AI 限制</td>
+<td>看出 AI 的限制，或拒絕錯誤建議</td>
+<td>1 → 5</td>
+<td>A，T2 作業 3：「後面卻發現它好像忘記前面的內容，或是回答開始偏離原本方向」</td>
+</tr>
+<tr>
+<td>SR03</td>
+<td>監控策略並修正</td>
+<td>監控自己的策略有沒有效，反思後修正</td>
+<td>3 → 7</td>
+<td>C，T1 作業 16：「覺得做得比較好之後，怕會又不見，所以換一個聊天室繼續」</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎麼解讀</strong></p>
+<ul>
+<li>探究類（SI01–SI04）四項都增加。但下學期的實驗報告與「至少向講者提一個問題」直接要求這些行為，所以這也反映任務設計。</li>
+<li>AI01 由 11 降到 4，不是學生退步：上學期作業 1、2 要求繳交提示詞，下學期多數作業沒有要求，所以看不到。</li>
+<li>AI02 是 0，是海報「查核 AI 是共同缺口」的依據。要補一句：AI 對話連結沒有讀，所以是「已讀素材裡沒有」。</li>
+<li>這張圖只算「有沒有至少一筆」，不計深度，也不計次數。</li>
+</ul>
+<h3 id="s17">6. 圖 4 中 AI 評定等級的依據是什麼？證據在哪？</h3>
+<figure><img src="img/explainer_fig4.png" alt="圖 4　八構面等級" loading="lazy"><figcaption>圖 4　八構面等級</figcaption></figure>
+<p><strong>依據</strong>：第 1 題那張規準表的級別描述，加上第 2 題的保守規則。海報上每一格的等級是「兩位 AI 取較低者」；兩位相同時數字是粗體；兩位都沒有證據，或只有一位給等級時，以交叉線標 NA。</p>
+<p><strong>證據在哪</strong>：<code>analysis/ai_assessment/runs/A/</code> 與 <code>runs/B/</code> 各有 14 個檔（每位學生一個）。每個檔裡，每學期每構面都有等級、可信度、一句限制，以及一到三筆附原文的證據。彙整後的等級在 <code>summary/levels_consensus.csv</code>，兩位的對照在 <code>summary/level_pairs.csv</code>。</p>
+<p><strong>三個等級各舉一例</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>等級</th>
+<th>學生、學期、構面</th>
+<th>原句</th>
+<th>AI 的理由</th>
+<th>AI 寫的限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>I，上學期，AI 協作</td>
+<td>「提示詞: 請以此網址內容在huggingface上建立gradio互動程式」</td>
+<td>自寫的提示詞只有一句，沒有限制、格式或驗收條件</td>
+<td>作業 1 的提示詞與教師範本幾乎相同；對話連結未讀</td>
+</tr>
+<tr>
+<td>1</td>
+<td>H，上學期，科學探究</td>
+<td>「在觀察到臨界波在圖表中清楚地呈現出來,還是會感到訝異與好奇」</td>
+<td>個人心得只描述觀察</td>
+<td>速度與厚度計算是小組成果，無法歸給個人</td>
+</tr>
+<tr>
+<td>3</td>
+<td>B，下學期，後設認知</td>
+<td>「一團糟；後來我試著減少廢話、精準用詞」</td>
+<td>說明原做法效果不佳、改變策略後再試並描述結果</td>
+<td>都是自述，沒有前後作品或對話可對照</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>分布</strong>：224 格裡第 2 級 178 格（79%）。上學期第 1 級 10 格、第 3 級 1 格；下學期第 1 級 1 格、第 3 級 12 格。</p>
+<p><strong>解讀時的三個提醒</strong></p>
+<ul>
+<li>等級集中在第 2 級，區辨度低；這也是 κ 只有 0.48 的原因。</li>
+<li>引文存在已由程式確認，但「這句話能不能支持這個等級」沒有人工檢查過。</li>
+<li>等級不是成績，不加總、不排名。</li>
+</ul>
+<h3 id="s18">7. 如何進行編碼並舉例</h3>
+<p><strong>編碼是什麼</strong>：在學生的文字裡找出「某一種行為的具體證據」，貼上一個代碼。它和等級不同：等級回答「做到什麼程度」，編碼回答「有沒有出現這種行為」。</p>
+<p><strong>步驟</strong></p>
+<ol>
+<li>編碼表先定好九個代碼（第 5 題那張表）。</li>
+<li>AI 讀完一位學生的全部素材後，每找到一處符合的內容，就記一筆：代碼、作業、檔案、原文逐字片段。</li>
+<li>只記有具體內容的；空泛的句子（例如「我學到很多」）不記。</li>
+<li>程式把每一筆引文拿回原檔比對，確認逐字存在。</li>
+<li>彙整時，一位學生在一個學期裡，<strong>兩位 AI 都至少記到一筆</strong>，才算這位學生有這種證據。</li>
+</ol>
+<p><strong>例一：AI01（自訂 AI 任務）——要跟教師範本比</strong></p>
+<ul>
+<li>上學期作業 1 的說明裡有教師給的範本提示詞。</li>
+<li>學生如果原樣照貼，不記。</li>
+<li>學生 A 在範本後面加了一句「並可以增加一些與生活中的工作的關聯」。這是他自己加的需求，記為 AI01。</li>
+</ul>
+<p><strong>例二：SI03（提出問題或假設）</strong></p>
+<ul>
+<li>學生 A 在下學期作業 3 寫：「這次地震會發生在青森外海？為什麼規模達 Mw 7.6，但海嘯沒有特別大？」</li>
+<li>這是可以去查資料回答的具體問題，記為 SI03。</li>
+<li>如果只寫「我對這個地震很好奇」，不記。</li>
+</ul>
+<p><strong>例三：同一段可以有不同代碼</strong></p>
+<ul>
+<li>學生 K 的「就是給AI 的資訊不夠多，不夠細節……下次我」這一段，評量者 A 記為 SR03（監控策略並修正）；同一份心得裡提到 AI 產生幻覺的原因，記為 AI04（辨識 AI 限制）。</li>
+</ul>
+<p><strong>這套編碼的限制</strong></p>
+<ul>
+<li>編碼者是 AI，不是受過訓練的人工編碼員；沒有人工抽樣核對。</li>
+<li>沒有正式的編碼手冊（每個代碼的納入與排除規則、正例與反例）。</li>
+<li>兩位 AI 的編碼一致性沒有另外算 κ，只用「兩位都找到」當門檻。</li>
+</ul>
+<h3 id="s19">8. GitHub 網頁連結的 QR code</h3>
+<div class="qr"><img src="img/qr.png" alt="海報網頁的 QR code"><span>掃描開啟海報網頁</span></div>
+<ul>
+<li>檔案：<code>poster/qr_github_pages.png</code>（984 × 984 像素，深藍色，容錯等級 M）。</li>
+<li>連結：https://oceanicdayi.github.io/2026_ASET_poster/</li>
+<li>已用程式解碼確認內容與網址相同，網頁回應正常。</li>
+<li>印在 A0 海報上建議邊長至少 4 公分。</li>
+</ul>
+<h3 id="s20">9. 新學期如何進行課程？從學生端收集哪些資料？</h3>
+<p>以下是建議，依這次遇到的缺口來排。量表名稱是我依既有知識提出的候選，中文版與授權要另外查證。</p>
+<p><strong>開學前要定好的三件事</strong></p>
+<ol>
+<li><strong>研究倫理與同意</strong>：開學第一週取得知情同意書（研究使用、作品引用、錄音錄影分開勾選），必要時送研究倫理審查。這次最大的卡關就在這裡。</li>
+<li><strong>研究問題與分析方法先寫下來</strong>：要比什麼、用哪個指標、用什麼檢定，在看到資料之前定案。</li>
+<li><strong>比較的對象</strong>：只有一個班時，至少做「同一批學生的前後測」；能找到沒有導入 AI 的平行班或前一屆的資料當對照更好。</li>
+</ol>
+<p><strong>要收集的資料</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>類別</th>
+<th>收什麼</th>
+<th>為什麼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景</td>
+<td>學系、先修課、程式與 AI 使用經驗</td>
+<td>這次無法排除先備差異</td>
+</tr>
+<tr>
+<td>概念理解（前後測）</td>
+<td>同一份概念測驗在期初與期末各測一次，不可使用 AI</td>
+<td>這次兩學期考卷不同，分數不能比。地球科學有現成的概念測驗題庫（例如 Geoscience Concept Inventory）可參考，或自編並請同行審題</td>
+</tr>
+<tr>
+<td>動機與自我效能（前後測）</td>
+<td>有信效度資料的量表，期初與期末各一次</td>
+<td>這次無法回答「AI 是否引起動機」。候選：科學學習動機量表（SMQ-II）、MSLQ 的動機分量表</td>
+</tr>
+<tr>
+<td>AI 素養與使用（前後測）</td>
+<td>AI 素養量表，加上每項作業的 AI 使用自述表</td>
+<td>知道學生實際怎麼用</td>
+</tr>
+<tr>
+<td>過程證據</td>
+<td>每項作業一併繳交提示詞、AI 對話匯出檔、版本紀錄；一段「AI 做了什麼、我決定了什麼、我怎麼檢查」</td>
+<td>這次 AI 對話幾乎都沒讀到，AI02 才會是 0</td>
+</tr>
+<tr>
+<td>獨立表現</td>
+<td>每個單元一次不可用 AI 的小任務（手算、手繪、換一筆資料重做）</td>
+<td>下學期這次只有期中考一項</td>
+</tr>
+<tr>
+<td>逐題資料</td>
+<td>期中期末考的逐題得分，題目對應到概念</td>
+<td>這次只有總分，而且多數人同分</td>
+</tr>
+<tr>
+<td>口頭證據</td>
+<td>口頭報告加教師追問，錄音並請學生同意；追問題目事先固定兩三題</td>
+<td>最能看出學生是否理解自己的作品</td>
+</tr>
+<tr>
+<td>分組貢獻</td>
+<td>分工表、個人負責部分、同儕互評</td>
+<td>這次分組成果無法歸到個人</td>
+</tr>
+<tr>
+<td>質性資料</td>
+<td>期末抽 4–6 位學生半結構訪談</td>
+<td>驗證「待驗證」的判斷</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>課程設計上要配合的調整</strong></p>
+<ul>
+<li><strong>設定錨定任務</strong>：期初、期中、期末各一次同類型、同難度的任務（例如都是「給一筆新資料，手繪加解釋」），才有可比的基準。</li>
+<li><strong>AI 查核寫進題目</strong>：每次 AI 繪圖或解說的作業，都要求指出一處 AI 與手算或原始資料不一致的地方。</li>
+<li><strong>考試留出鑑別空間</strong>：這次上學期 20 位有 12 位同為 95 分，看不出差異。</li>
+</ul>
+<p><strong>信度怎麼建立</strong></p>
+<ul>
+<li>作品評分用同一份規準，至少兩位人工評分者各自獨立評，先算評分者間一致性（加權 κ），再和 AI 比。</li>
+<li>評分前先一起評幾份校準，寫下每一級的範例。</li>
+<li>編碼要有編碼手冊，並抽樣由人工核對。</li>
+<li>量表報告內部一致性（Cronbach's α）。</li>
+</ul>
+<p><strong>效度怎麼建立</strong></p>
+<ul>
+<li>內容效度：測驗題與規準請兩三位同領域教師審查，對應到課程目標。</li>
+<li>三角檢證：作品證據、不用 AI 的測驗、口頭追問，三種來源方向一致才下結論。</li>
+<li>區分 AI 的兩種角色：AI 當學習工具的效果，和 AI 當評量工具的可靠度，分開設計、分開報告。</li>
+</ul>
+<p><strong>統計上的現實</strong></p>
+<p>一個班 20 人左右，只偵測得到很大的效果。兩條路：連續幾屆用同一套工具累積樣本；或者把研究定位成設計本位研究與個案研究，以描述和質性證據為主，不以顯著性為目標。</p></article></div>
+<footer>陳達毅｜臺北市立大學地球環境暨生物資源學系。文案、圖表與評量流程由生成式 AI 協助製作。</footer>
+</body></html>
